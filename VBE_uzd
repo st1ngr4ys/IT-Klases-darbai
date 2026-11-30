@@ -1,0 +1,14 @@
+with open("C:/Users/m.anejur/Documents/vienuoliktos-kl/IT-Klases-darbai/python _uzd/Duomenys.txt","r")as f:
+    kl_sk= int(f.readline()) # gaunamas klausimu skaicius
+    eil = []
+    for i in range(kl_sk):
+        eil.append(f.readline().split())
+    # print(eil)
+    didziausias = 0
+    for i in range(kl_sk):
+        for j in range(3,len(eil[i]),2):
+            # print(eil[i][j])
+            if  didziausias < float(eil[i][j]):
+                didziausias = float(eil[i][j])
+
+    print(didziausias)
