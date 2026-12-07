@@ -5,10 +5,19 @@ with open("C:/Users/m.anejur/Documents/vienuoliktos-kl/IT-Klases-darbai/python _
         eil.append(f.readline().split())
     # print(eil)
     didziausias = 0
-    for i in range(kl_sk):
+    for i in range(kl_sk): #iesko 
         for j in range(3,len(eil[i]),2):
-            # print(eil[i][j])
+
             if  didziausias < float(eil[i][j]):
                 didziausias = float(eil[i][j])
 
-    print(didziausias)
+    # print(didziausias)
+    sunkus_kl=[]
+    for klausimas in eil: #iesko sunkiu klausimu (klausimai kurie uztruko 9,8 s atsakyti)
+        for i in range(3,len(klausimas),2):
+            if float(klausimas[i]) == didziausias:
+                sunkus_kl.append(klausimas[0])
+    
+    print(sunkus_kl)
+
+    
